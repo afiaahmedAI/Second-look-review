@@ -1,0 +1,14 @@
+{
+  "name": "second-look-review",
+  "description": "Pre-PR code review that runs its judgment in fresh contexts",
+  "owner": {
+    "name": "second-look-review"
+  },
+  "plugins": [
+    {
+      "name": "second-look-review",
+      "source": "./",
+      "description": "Reviews a branch before you open a PR, in reviewer subagents that never saw the authoring session."
+    }
+  ]
+}

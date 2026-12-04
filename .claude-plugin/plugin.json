@@ -1,0 +1,16 @@
+{
+  "name": "second-look-review",
+  "displayName": "Second Look Review",
+  "version": "0.1.0",
+  "description": "Reviews a branch before you open a PR by fanning the diff out to reviewer subagents in fresh contexts, so the session that wrote the code is never the one that judges it.",
+  "author": {
+    "name": "fresh-eyes-review contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "pre-pr",
+    "subagents",
+    "quality-gates"
+  ]
+}
