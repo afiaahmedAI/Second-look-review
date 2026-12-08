@@ -240,7 +240,8 @@ second-look-review/
 |   |-- check-comment-noise_test.sh   its paired test
 |   |-- check-review-config.sh        guard: no dangling dispatch, orphan agent, or unlinked rule
 |   |-- check-review-config_test.sh   its paired test
-|   `-- install.sh                    copy the kit into another repo, non-destructively
+|   |-- install.sh                    copy the kit into another repo, non-destructively
+|   `-- install_test.sh               its paired test
 |-- docs/
 |   |-- design.md                     the protocol phase by phase, and why each phase is shaped so
 |   |-- failure-handling.md           validation, retries, logging, what a human sees
